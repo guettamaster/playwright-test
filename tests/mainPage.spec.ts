@@ -78,5 +78,3 @@ test.describe('Home page tests', () => {
       .toHaveAttribute('href', '/docs/intro');
   });
 });
-
-111
